@@ -34,7 +34,7 @@
     "@types/node-fetch": "2.6.1",
     "@types/react": "npm:types-react@19.0.0",
     "b64-lite": "1.4.0",
-    "eslint": "8.27.0",
+    "eslint": "9.26.0",
     "fs-extra": "10.0.1",
     "get-port": "6.1.2",
     "node-fetch": "3.2.3",
